@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title></title>
+	<script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+	<style type="text/css">
+	/*.main_part{
+		height: auto;
+		width: 100%;
+		float: left;
+	}*/
+	.top_menu{
+		height: 800px;
+		width: 100%;
+		float: left;
+        background-color: green;
+		
+	}
+	.menubar{
+		height: 200px;
+		width: 100%;
+		float: left;
+		margin-left: 60px;
+		
+	}
+	.menubar_up{
+		height: 120px;
+		width: 100%;
+		float: left;
+		
+	}
+	.menubar_down{
+		height: 80px;
+		width: 100%;
+		float: left;
+		
+	}
+	.symbol1{
+		height: 200px;
+		width: 300px;
+		float: left;
+	
+
+	}
+	.symbol2{
+		height: 200px;
+		width: 200px;
+		float: left;
+		
+
+	}
+	.symbol1 img{
+		height: 150px;
+		width: 150px;
+		margin-top: -15px;
+		margin-left: 60px;
+	}
+	.symbol2 img{
+		height: 60px;
+		width: 130px;
+		margin-top: 20px;
+		margin-left: 50px;
+	}
+	.addr{
+		height: 200px;
+		width: 500px;
+		float: left;
+		
+	}
+	.symbol{
+		height: 200px;
+		width: 20%;
+		float: left;
+		
+	}
+	.address{
+		height: 200px;
+		width: 80%;
+		float: left;
+		
+	}
+	.address h1{
+		font-size: 13px;
+		font-family: sans-serif;
+		text-align: justify;
+		margin-top: 30px;
+	}
+	.symbol ion-icon{
+		height: 40px;
+		width: 40px;
+		float: left;
+		color: skyblue;
+		margin-left: 40px;
+		margin-top: 25px;
+	}
+	.clock{
+		height: 100px;
+		width: 100px;
+		float: left;
+		
+	}
+	.clock ion-icon{
+		height: 30px;
+		width: 30px;
+		float: left;
+		margin-top: 30px;
+		margin-left: 10px;
+		color: blue;
+	}
+	.clock h1{
+		font-family: sans-serif;
+		font-size: 20px;
+		margin-top: 30px;
+	}
+	.icons{
+		height: 150px;
+		width: 150px;
+		float: left;
+		
+	}
+	.icons li{
+		display: inline-block;
+		list-style: none;
+		font-size: 20px;
+		margin-top: 12px;
+		margin-left: 10px;
+	}
+	.menubar_down1{
+		height: 80px;
+		width: 140px;
+		float: left;
+		
+		font-family: sans-serif;
+		font-size: 10px;
+		text-align: center;
+
+	}
+	.menubar_down2{
+		height: 80px;
+		width: 140px;
+		float: left;
+		
+		font-family: sans-serif;
+		font-size: 10px;
+		text-align: center;
+	}
+	/*.menubar_down3{
+		height: 80px;
+		width: 140px;
+		float: left;
+		
+		font-family: sans-serif;
+		font-size: 10px;
+		text-align: center;
+	}*/
+	.menubar_down4{
+		height: 80px;
+		width: 140px;
+		float: left;
+		
+		font-family: sans-serif;
+		font-size: 10px;
+		text-align: center;
+		margin-left: 130px;
+		margin-top: -40px;
+	}
+	.menubar_down5{
+		height: 80px;
+		width: 140px;
+		float: left;
+		
+		font-family: sans-serif;
+		font-size: 10px;
+		text-align: center;
+		margin-top: -40px;
+	}
+	.menubar_down6{
+		height: 80px;
+		width: 190px;
+		float: left;
+		
+		font-family: sans-serif;
+		font-size: 10px;
+		text-align: center;
+		margin-top: -40px;
+	}
+	.menubar_down7{
+		height: 80px;
+		width: 140px;
+		float: left;
+		
+		font-family: sans-serif;
+		font-size: 10px;
+		text-align: center;
+		margin-top: -40px;
+	}
+	.menubar_down8{
+		height: 80px;
+		width: 140px;
+		float: left;
+		
+		font-family: sans-serif;
+		font-size: 10px;
+		text-align: center;
+		margin-top: -40px;
+	}
+	.menubar_down3 select{
+		height: 30px;
+		width: 120px;
+		font-size: 25px;
+		font-family: sans-serif;
+		margin-top: 10px;
+	}
+	.mob{
+		height: 80px;
+		width: 50px;
+		float: left;
+		margin-top: -50px;
+		
+	}
+	.no{
+		height: 80px;
+		width: 140px;
+		float: left;
+		margin-top: -50px;
+		
+	}
+	.mob ion-icon{
+		height: 50px;
+		width: 50px;
+		float: left;
+		background-color: lightgreen;
+		border-radius: 50%;
+		color: white;
+		margin-top: -2px;
+	}
+	.no p{
+		font-size: 20px;
+		margin-top: -4px;
+		font-family: sans-serif;
+		margin-left: 10px;
+	}
+	.top_image{
+		height: 700px;
+		width: 100%;
+		float: left;
+		
+	}
+	.top_image img{
+		height: 550px;
+		width: 92%;
+		margin-left: 60px;
+	}
+	.top_menu2{
+		height: 800px;
+		width: 100%;
+		float: left;
+		background-color: yellow;
+	}
+	.top_menu2_top{
+		height: 40%;
+		width: 100%;
+		float: left;
+		background-color: pink;
+	}	
+	.top_menu2_bottom{
+		height: 800px;
+		width: 100%;
+		float: left;
+		background-color: gray;
+	}
+	.top_menu2_top h1{
+		font-size: 40px;
+		font-family: sans-serif;
+	    padding-left: 100px;
+	    padding-right: 100px;
+
+	}
+	.top_menu2_top p{
+		font-size: 20px;
+		font-family: sans-serif;
+		padding-left: 100px;
+	    padding-right: 100px;
+	    text-align: justify;
+	}
+	.top_menu2_bottom img{
+		height: 80%;
+		width: 70%;
+		margin-top: 50px;
+		margin-left: 200px;
+	}
+	.top_menu3{
+		height: 800px;
+		width: 100%;
+		float: left;
+		background-color: yellow;
+		margin-top: 300px;
+	}
+	.top_menu3_left{
+        height: 80%;
+        width: 40%;
+        float: left;
+        background-color: blue;
+        margin-left: 150px;
+	}
+	.top_menu3_right{
+        height: 80%;
+        width: 40%;
+        float: left;
+        background-color: red;
+        
+	}
+	.top_menu3_left img{
+		height: 450px;
+		width: 650px;
+		margin-top: 60px;
+	}
+	.top_menu3_right h2{
+		font-size: 30px;
+		font-family: sans-serif;
+		color: blue;
+	}
+.top_menu3_right h1{
+        font-size: 35px;
+		font-family: sans-serif;
+}
+.top_menu3_right p{
+	text-align: justify;
+	font-family: sans-serif;
+	font-size: 18px;
+}
+.small_box{
+	height: 330px;
+	width: 100%;
+	float: left;
+	background-color: pink;
+}
+.box1{
+	height: 30px;
+	width: 50%;
+	float: left;
+	background-color: yellow;
+}	
+	
+
+
+
+	</style>
+</head>
+<body>
+	<!--<div class="main_part">-->
+		<div class="top_menu">
+			<div class="menubar">
+				<div class="menubar_up">
+					<div class="symbol1">
+						<img src="https://www.jinkushalcardiaccare.com/wp-content/uploads/2023/10/JCC-LOGO.png">
+					</div>
+					<div class="symbol2">
+						<img src="https://www.jinkushalcardiaccare.com/wp-content/uploads/2024/03/NABH-.png">
+					</div>
+					<div class="addr">
+						<div class="symbol">
+							<ion-icon name="location-outline"></ion-icon>
+						</div>
+						<div class="address">
+							<h1>Second floor, Rosa Vista, opposite Suraj Water park
+                            Kavesar, Ghodbunder road, Thane west - 400607</h1>
+						</div>
+					</div>
+					<div class="clock">
+						<ion-icon name="timer-outline"></ion-icon>
+						<h1>24/7</h1>
+					</div>
+					<div class="icons">
+						<ul>							
+							<li><ion-icon name="logo-facebook"></ion-icon></li>
+							<li><ion-icon name="logo-instagram"></ion-icon></li>
+							<li><ion-icon name="logo-youtube"></ion-icon></li>
+						</ul>
+					</div>
+				</div>
+				<div class="menubar_down">
+					<div class="menubar_down1">
+						<h1>About Us</h1>
+					</div>
+					<div class="menubar_down2">
+						<h1>Departments</h1>
+					</div>
+
+					<div class="menubar_down3">
+					<select name="Facilities " required>	
+            		
+            		<option value="Facilities" selected>Facilities</option>
+            		<option value="2D ECHO">2D ECHO</option>
+            		<option value="STREES TEST(TMT)">STREES TEST(TMT)</option>
+            		<option value="Sonography">Sonography</option>
+            		<option value="x-ray">x-ray</option>
+            		<option value="Pulmonary Function Test">Pulmonary Function Test</option>
+            		<option value="Dialyses">Dialyses</option>
+            		<option value="Dobutamine Stress Echocardiogram">Dobutamine Stress Echocardiogram</option>
+            		</select>              		     
+					</div>
+					
+					<div class="menubar_down4">
+						<h1>Our Doctor</h1>
+					</div>
+					<div class="menubar_down5">
+						<h1>For Paitents</h1>
+					</div>
+					<div class="menubar_down6">
+						<h1>Cashless Facilities</h1>
+					</div>
+					<div class="menubar_down7">
+						<h1>Blogs</h1>
+					</div>
+					<div class="menubar_down8">
+						<h1>Contact Us</h1>
+					</div>
+					<div class="menubar_down9">
+						<div class="mob">
+							<ion-icon name="call-outline"></ion-icon>
+						</div>
+						<div class="no">
+							<p>+9069496843<br>Call For Apointment</p>
+						</div>
+					</div>
+
+				</div>
+			</div>
+            <div class="top_image">
+            	<img src="https://www.jinkushalcardiaccare.com/wp-content/uploads/2023/10/TAVI-Procedures-in-Thane.jpg">
+            </div>
+		</div>
+		<div class="top_menu2">
+			<div class="top_menu2_top">
+				<h1>TAVI/TAVR a life saving game changer procedure now available in Thane-At Jinkushal Hospital</h1>
+				<p>Jinkushal Hospital, renowned for pioneering medical treatments, stands at the forefront of cardiac innovations with its comprehensive Transcatheter Aortic Valve Implantation (TAVI) or Transcatheter Aortic Valve Replacement (TAVR) procedures in Thane. Our TAVI specialist doctors in Thane provide exceptional care, making us the prime destination for patients seeking the best TAVI doctors and top-tier TAVI cardiac surgery in Thane.<br><br>
+
+Aortic stenosis, a condition where the aortic valve doesn’t fully open, obstructing blood flow, has been historically addressed via an open heart valve replacement. However, open heart surgeries can be risky for those above 60 or those with underlying conditions. This has paved the way for TAVI (Transcatheter Aortic Valve Implantation) and TAVR (Transcatheter Aortic Valve Replacement) as favored alternatives.</p>
+			</div>
+			<div class="top_menu2_bottom">
+			<img src="https://www.jinkushalcardiaccare.com/wp-content/uploads/2024/05/NABH-Banner.jpg">
+			</div>
+		</div>
+		<div class="top_menu3">
+			<div class="top_menu3_left">
+				<img src="https://www.jinkushalcardiaccare.com/wp-content/uploads/2023/05/about-photo-min-recp.png">
+			</div>
+			<div class="top_menu3_right">
+				<h2>Advance Cardiac Care Hospital in Thane</h2>
+				<h1>Jinkushal Cardiac Care</h1>
+				<p>Jinkushal Cardiac Care and Superspecialty Hospital is a full-fledged multi-specialty hospital with 30 beds out of which 7beds are dedicated for ICU. It is state of art infrastructure equipped with all high end machines and instruments. The hospital has a CATHLAB which is one of its kind and has inbuilt CT scan and AI which makes it best for treating emergency cases of acute paralysis and heart attack, it also has two Major OTs and a Supramajor OT for cardiac cases.</p>
+				<div class="small_box">
+					<div box1></div>
+					<div box2></div>
+					<div box3></div>
+					<div box4></div>
+					<div box5></div>
+					<div box6></div>
+					<div box7></div>
+					<div box8></div>
+					<div box9></div>
+					<div box10></div>
+
+				</div>
+			</div>
+		</div>
+	
+	
+</body>
